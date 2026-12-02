@@ -31,8 +31,8 @@
 
 <div align="center">
 <span>  </span>
- </span><img height="255px" src="https://gh-stats.encho.ink/api/top-langs/?username=Enchograph&layout=donut&count_private=true" /><span> 
- </span><img height="255px" src="https://gh-stats.encho.ink/api/top-langs/?username=Enchograph&count_private=true" /><span> 
+ </span><img height="255px" src="https://gh-stats.encho.ink/api/top-langs/?username=Enchograph&layout=donut&count_private=true&langs_count=7" /><span> 
+ </span><img height="255px" src="https://gh-stats.encho.ink/api/top-langs/?username=Enchograph&count_private=true&langs_count=7" /><span> 
 <span>  </span>
 </div>
 <br><br><br>
